@@ -26,6 +26,7 @@ try {
 
 } catch (PDOException $e) {
     echo "<p>Fout!</p>";
-    echo "<p>Foutmelding: " . $e->getMessage() . "</p>";
+    error_log($e->getMessage());
+    echo "<p>Er ging iets mis. Probeer het later opnieuw.</p>";
     exit;
 }
