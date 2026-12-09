@@ -1,0 +1,4 @@
+# Block direct web access to config, SQL dumps and docs
+<FilesMatch "^(config(\.local)?(\.example)?\.php|.*\.sql|.*\.md)$">
+    Require all denied
+</FilesMatch>

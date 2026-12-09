@@ -1,6 +1,6 @@
 body {
     margin: 0;
-    font-family: Arial;
+    font-family: Arial, sans-serif;
     min-height: 100vh;
     background-image: url(assets/food-background.jpg);
     background-size: cover;
@@ -293,4 +293,16 @@ h1 {
     .recepten {
         grid-template-columns: 1fr;
     }
+}
+/* Hidden visually, but read by screen readers (used for form labels) */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
 }

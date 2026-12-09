@@ -99,18 +99,15 @@ CREATE TABLE `gebruikers` (
   `wachtwoord` varchar(255) NOT NULL,
   PRIMARY KEY (`id`),
   UNIQUE KEY `gebruikersnaam` (`gebruikersnaam`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
 -- Dumping data for table `gebruikers`
 --
 
-LOCK TABLES `gebruikers` WRITE;
-/*!40000 ALTER TABLE `gebruikers` DISABLE KEYS */;
-INSERT INTO `gebruikers` VALUES (1,'markie','$2y$12$QVgXpESzVdp4lvrz0njPe.MkwQotRAqB5TP.TC7r0hCJWl.8TnCoG'),(2,'emre','$2y$12$I/MiNKDvwNl4khpFOPBPje1Dl6RQNy7Z0nr0Il.WXCf2QqFYUaTrC'),(3,'test','$2y$12$RbaLVg3QwfhB6EM1PPjgv.mzkGg29BlL59aD4UGSOIkYMPtSHQzm2'),(4,'tariq','$2y$12$dW04R3JwgrtgwkAUV9IgEu4YlPx1A2WzhtrsF75laXAYtbscoWa9e'),(5,'baas','$2y$12$HgZ64Gzy/AGS0NnShMHc5.08UoYGqa8gFPDr2mwIdtstqnbXZJsry'),(6,'markie-mark','$2y$12$y4UGtpsViiRRLe78RAfB8uV0Z15XA927gVt3v1G9it2nPVrlCuktm');
-/*!40000 ALTER TABLE `gebruikers` ENABLE KEYS */;
-UNLOCK TABLES;
+-- User accounts are intentionally NOT included in this dump (no password hashes in git).
+-- Register a new account via registeren.php after importing.
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
 

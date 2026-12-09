@@ -11,16 +11,18 @@
 </head>
 <body>
 <form method="post" class="formulier">
-    <p class="fout"><?= $melding ?></p>
+    <p class="fout"><?= htmlspecialchars($melding, ENT_QUOTES, 'UTF-8') ?></p>
 
     <div class="form-container">
         <h1>Inloggen</h1> <br>
-        <label>
-            <input type="text" name="gebruikersnaam" placeholder="Gebruikersnaam" required>
+        <label for="login-gebruikersnaam">
+            <span class="visually-hidden">Gebruikersnaam</span>
+            <input type="text" id="login-gebruikersnaam" name="gebruikersnaam" placeholder="Gebruikersnaam" autocomplete="username" required>
         </label>
 
-        <label>
-            <input type="password" name="wachtwoord" placeholder="Wachtwoord" required>
+        <label for="login-wachtwoord">
+            <span class="visually-hidden">Wachtwoord</span>
+            <input type="password" id="login-wachtwoord" name="wachtwoord" placeholder="Wachtwoord" autocomplete="current-password" required>
         </label>
 
         <button type="submit" class="knop">Inloggen</button>

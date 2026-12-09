@@ -28,6 +28,7 @@ try {
     // Foutafhandeling als de query niet wordt uitgevoerd
     echo "<p>FOUT!</p>";
     echo "<p>Query: " . $query . "</p>";
-    echo "<p>Foutmelding: " . $e->getMessage() . "</p>";
+    error_log($e->getMessage());
+    echo "<p>Er ging iets mis. Probeer het later opnieuw.</p>";
     exit;
 }
